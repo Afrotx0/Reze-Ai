@@ -1,3 +1,4 @@
+
 const MENU_IMG = "https://raw.githubusercontent.com/MohamedVex/Lora-Upload1/main/uploads/1794253862863.jpg";
 
 const handler = async (m, { conn, args, command, cli }) => {
@@ -120,10 +121,11 @@ _↳ اختار قسم من القائمة عشان يبعتلك اوامر ال
             },
           },
           {
-            name: "quick_reply",
+            name: "cta_url",
             params: {
               display_text: "القناة",
               url: "https://whatsapp.com/channel/0029VaQim2bAu3aPsRVaDq3v",
+              merchant_url: "https://whatsapp.com/channel/0029VaQim2bAu3aPsRVaDq3v",
             },
           },
         ],
