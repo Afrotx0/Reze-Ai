@@ -121,7 +121,7 @@ npm start
 
 For questions, support, or collaboration, feel free to contact the developer:
 
-- **Owner1**: [Owner Contact](https://wa.me/T7_14)
+- **Owner1**: [Owner Contact](https://wa.me/T7_15)
 - **Owner2**: [Owner Contact](https://wa.me/VA4_)
 - **Owner3**: [Owner Contact](https://wa.me/966575252858)
 - **Channel WhatsApp**: [Channel WhatsApp](https://whatsapp.com/channel/0029VaQim2bAu3aPsRVaDq3v) 
