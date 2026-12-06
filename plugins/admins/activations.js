@@ -10,8 +10,8 @@ const handler = async (m, { conn, command, args }) => {
               `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n\n` +
               `*『 🪻 اختار التفعيل اللي عايزه من الزرار 』*\n\n` +
               `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-              `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`,
-        footer: "reze ⇆ 𝐛𝐲 : 𝐕𝐈𝐈𝟕",
+              `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`,
+        footer: "reze ⇆ 𝐛𝐲 : AFROTO",
         buttons: [
           {
             name: "single_select",
@@ -49,8 +49,8 @@ const handler = async (m, { conn, command, args }) => {
           }
         ],
         newsletter: {
-          name: '𝐕𝐈𝐈7 ~ 𝐂𝐡𝐚𝐧𝐧𝐞𝐥 🕷️',
-          jid: '120363225356834044@newsletter'
+          name: '𝐵𝛩𝑇 𝐖𝐇𝐀𝐓𝐒𝐀𝐏𝐏 𝐁𝐋𝐀𝐂𝐊 🇪🇬 ~ 𝐂𝐡𝐚𝐧𝐧𝐞𝐥 🕷️',
+          jid: '120363291329944922@newsletter'
         }
       }, { quoted: m });
       return;
@@ -75,7 +75,7 @@ const handler = async (m, { conn, command, args }) => {
       `⦑ ➊ ⦒ ⦂ ${names[type]}\n` +
       `⦑ ➋ ⦒ ⦂ الـحـالـة ↜ ⟦ ${global.db.groups[m.chat][type] ? "مـفـعـل ✅" : "مـعـطـل ❌"} ⟧\n\n` +
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`
+      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`
     );
   }
 
@@ -86,7 +86,7 @@ const handler = async (m, { conn, command, args }) => {
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n\n` +
       `⦑ ➊ ⦒ ⦂ .بـان @شـخـص\n\n` +
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`
+      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`
     );
 
     if (!global.db.users) global.db.users = {};
@@ -100,7 +100,7 @@ const handler = async (m, { conn, command, args }) => {
             `⦑ ➊ ⦒ ⦂ الـمـسـتـخـدم ↜ ⟦ @${mentioned.split('@')[0]} ⟧\n` +
             `⦑ ➋ ⦒ ⦂ الـحـالـة ↜ ⟦ مـحـظـور 🚫 ⟧\n\n` +
             `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-            `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`, 
+            `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`, 
       mentions: [mentioned] 
     }, { quoted: m });
     return;
@@ -113,7 +113,7 @@ const handler = async (m, { conn, command, args }) => {
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n\n` +
       `⦑ ➊ ⦒ ⦂ .فـك_بـان @شـخـص\n\n` +
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`
+      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`
     );
 
     if (global.db.users?.[mentioned]) {
@@ -127,7 +127,7 @@ const handler = async (m, { conn, command, args }) => {
             `⦑ ➊ ⦒ ⦂ الـمـسـتـخـدم ↜ ⟦ @${mentioned.split('@')[0]} ⟧\n` +
             `⦑ ➋ ⦒ ⦂ الـحـالـة ↜ ⟦ مـفـعـول ✅ ⟧\n\n` +
             `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-            `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`, 
+            `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`, 
       mentions: [mentioned] 
     }, { quoted: m });
     return;
