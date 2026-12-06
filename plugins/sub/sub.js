@@ -32,7 +32,7 @@ const handler = async (m, { conn, text, command, cli }) => {
       `\u200F⦑ ➊ ⦒ ⦂ اكتب الأمر وبجانبه رقمك مع رمز الدولة\n` +
       `\u200F⦑ ➋ ⦒ ⦂ مثال ↜ ⟦ .${command} \u200E2010xxxxxxxx\u200F ⟧\n\n` +
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-      `\u200E> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`
+      `\u200E> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`
     );
   }
 
@@ -78,8 +78,8 @@ const handler = async (m, { conn, text, command, cli }) => {
         `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
         `\u200F⦑ 📌 ⦒ ⦂ الـخطـوات ↜ الأجهزة المرتبطة ⬅️ الربط بكود\n` +
         `\u200F⦑ ⚠️ ⦒ ⦂ تـنـبـيـه ↜ الكود تنتهي صلاحيته خلال ثوانٍ\n\n` +
-        `\u200E> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`,
-      footer: "reze ⇆ 𝐛𝐲 : 𝐕𝐈𝐈𝟕",
+        `\u200E> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`,
+      footer: "reze ⇆ 𝐛𝐲 : AFROTO",
       image: botImg,
       contextInfo: cli?.config?.info?.channel,
       buttons: [
@@ -92,8 +92,8 @@ const handler = async (m, { conn, text, command, cli }) => {
         },
       ],
       newsletter: {
-        name: "𝐕𝐈𝐈𝟕 ~ 𝐂𝐡𝐚𝐧𝐧𝐞𝐥 🪻",
-        jid: "120363225356834044@newsletter",
+        name: "𝐵𝛩𝑇 𝐖𝐇𝐀𝐓𝐒𝐀𝐏𝐏 𝐁𝐋𝐀𝐂𝐊 🇪🇬 ~ 𝐂𝐡𝐚𝐧𝐧𝐞𝐥 🕷️",
+        jid: "120363291329944922@newsletter",
       },
     },
     { quoted: status }
@@ -111,11 +111,11 @@ const handler = async (m, { conn, text, command, cli }) => {
             `\u200F⦑ 📱 ⦒ ⦂ الرقم ↜ ⟦ \u200E${digits}\u200F ⟧\n` +
             `\u200F⦑ 🤖 ⦒ ⦂ الحالة ↜ ⟦ البوت جاهز للاستخدام الآن ⟧\n\n` +
             `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-            `\u200E> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`,
+            `\u200E> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`,
           url: botImg,
           height: 438,
           width: 734,
-          title: "𝐑 𝐄 𝐙 𝐄 — 𝐕𝐈𝐈7 🪻 | 𝐁𝐨𝐭 𝐢𝐬 𝐛𝐮𝐢𝐥𝐭 𝐨𝐧 𝐭𝐡𝐞 𝐌𝐄𝐎𝐖𝐒𝐀𝐁 𝐅𝐫𝐚𝐦𝐞𝐰𝐨𝐫𝐤",
+          title: "𝐵𝛩𝑇 𝐖𝐇𝐀𝐓𝐒𝐀𝐏𝐏 𝐁𝐋𝐀𝐂𝐊 🇪🇬 ~ 𝐂𝐡𝐚𝐧𝐧𝐞𝐥 🕷️",
           description: "نـظـام الـبـوتـات الـفـرعـيـة 🪻",
         },
         { quoted: status }
