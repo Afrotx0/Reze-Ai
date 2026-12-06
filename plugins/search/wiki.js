@@ -12,7 +12,7 @@ const handler = async (m, { conn, text, command, cli }) => {
       `⦑ ➊ ⦒ ⦂ .${command} ↜ ⟦ ابـحـث عـن أي مـعـلـومـة ⟧\n` +
       `⦑ ➋ ⦒ ⦂ مثال ↜ ⟦ .${command} مصر ⟧\n\n` +
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`
+      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`
     );
   }
 
@@ -33,7 +33,7 @@ const handler = async (m, { conn, text, command, cli }) => {
       `⦑ 📌 ⦒ ⦂ الـعـنـوان ↜ ⟦ ${data.title || query} ⟧\n\n` +
       `${data.description.trim()}\n\n` +
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`;
+      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`;
 
     if (data.image) {
       try {
