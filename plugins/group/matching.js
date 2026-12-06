@@ -11,27 +11,27 @@ const handler = async (m, { conn, args }) => {
 
     await conn.buttonV2(m.chat, {
       text: "# Boy 🚹",
-      footer: "> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷",
+      footer: "> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷",
       image: boy,
       buttons: [
         {
           name: "cta_url",
           buttonParamsJson: JSON.stringify({
             display_text: "📎╎ قــنــاتــي ",
-            url: "https://whatsapp.com/channel/0029Vb3UUKz3QxS3bgWmTc3x",
-            merchant_url: "https://whatsapp.com/channel/0029Vb3UUKz3QxS3bgWmTc3x"
+            url: "https://whatsapp.com/channel/0029VacWb364dTnEKmVWd628",
+            merchant_url: "https://whatsapp.com/channel/0029VacWb364dTnEKmVWd628"
           })
         }
       ],
       newsletter: {
-        name: '𝐕𝐈𝐈7 ~ 𝐂𝐡𝐚𝐧𝐧𝐞𝐥 🕷️',
-        jid: '120363225356834044@newsletter'
+        name: '𝐵𝛩𝑇 𝐖𝐇𝐀𝐓𝐒𝐀𝐏𝐏 𝐁𝐋𝐀𝐂𝐊 🇪🇬 ~ 𝐂𝐡𝐚𝐧𝐧𝐞𝐥 🕷️',
+        jid: '120363291329944922@newsletter'
       }
     }, { quoted: m });
 
     return await conn.buttonV2(m.chat, {
       text: "# girl 🚺",
-      footer: "> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷",
+      footer: "> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷",
       image: girl,
       buttons: [
         {
@@ -43,8 +43,8 @@ const handler = async (m, { conn, args }) => {
         }
       ],
       newsletter: {
-        name: '𝐕𝐈𝐈7 ~ 𝐂𝐡𝐚𝐧𝐧𝐞𝐥 🕷️',
-        jid: '120363225356834044@newsletter'
+        name: '𝐵𝛩𝑇 𝐖𝐇𝐀𝐓𝐒𝐀𝐏𝐏 𝐁𝐋𝐀𝐂𝐊 🇪🇬 ~ 𝐂𝐡𝐚𝐧𝐧𝐞𝐥 🕷️',
+        jid: '120363291329944922@newsletter'
       }
     }, { quoted: m });
 
