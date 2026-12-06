@@ -11,7 +11,7 @@ const handler = async (m, { conn, text, command }) => {
       `⦑ ➋ ⦒ ⦂ .${command} اسم | مؤلف ↜ ⟦ لتحديد الاسم والمؤلف ⟧\n` +
       `⦑ ➌ ⦒ ⦂ مثال ↜ ⟦ .${command} reze | VII7 ⟧\n\n` +
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`
+      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`
     );
 
   if (/video/.test(mime) && (q.msg?.seconds || q.seconds || 0) > 10)
@@ -20,7 +20,7 @@ const handler = async (m, { conn, text, command }) => {
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n\n` +
       `⦑ ➊ ⦒ ⦂ الفيديو لازم يكون ↜ ⟦ 10 ثواني أو أقل ⟧\n\n` +
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`
+      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`
     );
 
   try {
@@ -31,7 +31,7 @@ const handler = async (m, { conn, text, command }) => {
         `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n\n` +
         `⦑ ➊ ⦒ ⦂ حاول تاني\n\n` +
         `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-        `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`
+        `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`
       );
 
     const [pack, author] = (text || "").split("|").map(v => v.trim());
@@ -54,7 +54,7 @@ const handler = async (m, { conn, text, command }) => {
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n\n` +
       `⦑ ➊ ⦒ ⦂ ${e.message}\n\n` +
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`
+      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`
     );
   }
 };
