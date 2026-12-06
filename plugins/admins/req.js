@@ -24,7 +24,7 @@ const req = async (m, { conn, command, text, cli }) => {
           `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n\n` +
           `${list}\n\n` +
           `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-          `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`,
+          `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`,
         mentions: res.map((u) => u.jid),
         contextInfo: cli.config.info.channel,
       },
@@ -65,7 +65,7 @@ const req = async (m, { conn, command, text, cli }) => {
             `⦑ ➌ ⦒ ⦂ .قبول_ريكوست all / الكل ↜ ⟦ قـبـول كـل الـطـلـبـات ⟧\n` +
             `⦑ ➍ ⦒ ⦂ .قبول_ريكوست 1 ↜ ⟦ قـبـول طـلـب بـالـرقـم ⟧\n\n` +
             `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-            `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`,
+            `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`,
           contextInfo: cli.config.info.channel,
         },
         { quoted: m },
@@ -101,7 +101,7 @@ const req = async (m, { conn, command, text, cli }) => {
           `⦑ ➌ ⦒ ⦂ .قبول_ريكوست all / الكل ↜ ⟦ قـبـول كـل الـطـلـبـات ⟧\n` +
           `⦑ ➍ ⦒ ⦂ .قبول_ريكوست 1 ↜ ⟦ قـبـول طـلـب بـالـرقـم ⟧\n\n` +
           `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-          `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`,
+          `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`,
         contextInfo: cli.config.info.channel,
       },
       { quoted: m },
