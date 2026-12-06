@@ -7,9 +7,9 @@
   "author": "",
   "type": "module",
   "main": "index.js",
-  "engines": {
-    "node": ">=20"
-  },
+"engines": {
+  "node": ">=22.18.0"
+}
   "scripts": {
     "start": "node index.js"
   },
