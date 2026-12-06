@@ -75,7 +75,7 @@ const handler = async (m, { conn, cli }) => {
     details,
     ``,
     `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ──`,
-    `\u200E> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`,
+    `\u200E> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`,
   ].join("\n");
 
   try { await m.react("🪻"); } catch {}
