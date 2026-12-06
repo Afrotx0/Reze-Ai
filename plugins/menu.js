@@ -124,8 +124,8 @@ _↳ اختار قسم من القائمة عشان يبعتلك اوامر ال
             name: "cta_url",
             params: {
               display_text: "القناة",
-              url: "https://whatsapp.com/channel/0029VaQim2bAu3aPsRVaDq3v",
-              merchant_url: "https://whatsapp.com/channel/0029VaQim2bAu3aPsRVaDq3v",
+              url: "https://whatsapp.com/channel/0029VacWb364dTnEKmVWd628",
+              merchant_url: "https://whatsapp.com/channel/0029VacWb364dTnEKmVWd628",
             },
           },
         ],
@@ -187,7 +187,7 @@ ${cmdsList}
 
 ── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── 
 ⦑ 🪻 ⦒ ⦂ ~ ${cli?.config?.info?.nameBot || "Reze_bot"} ↜ ⟦ رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا ❤️ ⟧
-> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`.trim();
+> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`.trim();
 
   await conn.linkPreview(
     m.chat,
@@ -196,7 +196,7 @@ ${cmdsList}
       url: MENU_IMG,
       height: 438,
       width: 734,
-      title: "𝐑 𝐄 𝐙 𝐄 — 𝐕𝐈𝐈7 🪻 | 𝐁𝐨𝐭 𝐢𝐬 𝐛𝐮𝐢𝐥𝐭 𝐨𝐧 𝐭𝐡𝐞 𝐌𝐄𝐎𝐖𝐒𝐀𝐁 𝐅𝐫𝐚𝐦𝐞𝐰𝐨𝐫𝐤",
+      title: "𝐵𝛩𝑇 𝐖𝐇𝐀𝐓𝐒𝐀𝐏𝐏 𝐁𝐋𝐀𝐂𝐊 🇪🇬 ~ 𝐂𝐡𝐚𝐧𝐧𝐞𝐥 🕷️",
       description: cat[2] === "all" ? "قـائـمـة جـمـيـع أوامـر الـبـوت 🪻" : `قـائـمـة أوامـر قـسـم ${cat[1]} ${cat[3]}`,
     },
     { quoted: status },
