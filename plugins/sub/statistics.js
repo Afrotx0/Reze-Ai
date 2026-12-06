@@ -7,7 +7,7 @@ let handler = async (m, { conn, command }) => {
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n\n` +
       `⦑ ➊ ⦒ ⦂ تأكد إن البوتات الفرعية متصلة\n\n` +
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`
+      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`
     );
 
   const stats = await sub.stats();
@@ -24,7 +24,7 @@ let handler = async (m, { conn, command }) => {
     `⦑ ➎ ⦒ ⦂ الحد الأقصى ↜ ⟦ ${stats.max} ⟧\n` +
     `⦑ ➏ ⦒ ⦂ الحالة ↜ ⟦ ${status} ⟧\n\n` +
     `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-    `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`
+    `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`
   );
 };
 
