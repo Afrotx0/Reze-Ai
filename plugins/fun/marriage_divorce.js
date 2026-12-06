@@ -89,7 +89,7 @@ const handler = async (m, { conn, cli, command, args }) => {
           `⦑ 🤵 ⦒ ⦂ الطرف الأول ↜ ⟦ @${sender.split("@")[0].split(":")[0]} ⟧\n` +
           `⦑ 👰 ⦒ ⦂ الطرف الثاني ↜ ⟦ @${partner.split("@")[0].split(":")[0]} ⟧\n\n` +
           `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-          `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`,
+          `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`,
         mentions: [sender, partner],
         contextInfo: cli?.config?.info?.channel,
       },
@@ -162,7 +162,7 @@ const handler = async (m, { conn, cli, command, args }) => {
           `⦑ 💍 ⦒ ⦂ [@${sender.split("@")[0].split(":")[0]}] متزوج بـ [@${senderPartner.split("@")[0].split(":")[0]}]\n` +
           `_↳ الرجاء الطلاق أولاً عبر كتابة .طلاق_\n\n` +
           `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-          `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`,
+          `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`,
         mentions: [sender, senderPartner],
         contextInfo: cli?.config?.info?.channel,
       },
@@ -194,7 +194,7 @@ const handler = async (m, { conn, cli, command, args }) => {
           `⦑ 💍 ⦒ ⦂ [@${target.split("@")[0].split(":")[0]}] متزوج بـ [@${targetPartner.split("@")[0].split(":")[0]}]\n` +
           `_↳ الرجاء الطلاق أولاً عبر كتابة .طلاق_\n\n` +
           `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-          `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`,
+          `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`,
         mentions: [target, targetPartner],
         contextInfo: cli?.config?.info?.channel,
       },
@@ -219,7 +219,7 @@ const handler = async (m, { conn, cli, command, args }) => {
         `❤️ *نتمنى لكم حياة مليئة بالحب والسعادة والوفاق.* ❤️\n\n` +
         `🌹 *بارك الله لكما وبارك عليكما وجمع بينكما في خير.* 🌹\n\n` +
         `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-        `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`,
+        `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`,
       mentions: [sender, target],
       contextInfo: cli?.config?.info?.channel,
     },
