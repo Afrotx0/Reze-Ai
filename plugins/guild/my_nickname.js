@@ -21,7 +21,7 @@ const handler = async (m, { conn }) => {
         `⦑ ➊ ⦒ ⦂ الـعـضـو ↜ ⟦ @${target.split('@')[0]} ⟧\n` +
         `⦑ ➋ ⦒ ⦂ الـلـقـب ↜ ⟦ ${nick} ⟧\n\n` +
         `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-        `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`,
+        `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`,
         { mentions: [target] }
     );
 };
