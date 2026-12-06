@@ -7,7 +7,7 @@ const handler = async (m, { cli, text }) => {
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n\n` +
       `⦑ ➊ ⦒ ⦂ تأكد إن البوتات الفرعية متصلة\n\n` +
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`
+      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`
     );
 
   if (!text || !text.trim())
@@ -18,7 +18,7 @@ const handler = async (m, { cli, text }) => {
       `⦑ ➋ ⦒ ⦂ .${handler.command[0]} ↜ ⟦ all ⟧\n` +
       `⦑ ➌ ⦒ ⦂ مثال ↜ ⟦ .${handler.command[0]} 201012345678 ⟧\n\n` +
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`
+      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`
     );
 
   const target = text.trim();
@@ -30,7 +30,7 @@ const handler = async (m, { cli, text }) => {
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n\n` +
       `⦑ ➊ ⦒ ⦂ ضيف بوت فرعي الأول\n\n` +
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`
+      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`
     );
 
   if (target.toLowerCase() === 'all') {
@@ -51,7 +51,7 @@ const handler = async (m, { cli, text }) => {
       `⦑ ➊ ⦒ ⦂ تم حذف ↜ ⟦ ${deleted} ⟧\n` +
       `⦑ ➋ ⦒ ⦂ من أصل ↜ ⟦ ${list.length} ⟧\n\n` +
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`
+      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`
     );
   }
 
@@ -63,7 +63,7 @@ const handler = async (m, { cli, text }) => {
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n\n` +
       `⦑ ➊ ⦒ ⦂ تأكد من الرقم ↜ ⟦ ${target} ⟧\n\n` +
       `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`
+      `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`
     );
 
   await sub.remove(target);
@@ -74,7 +74,7 @@ const handler = async (m, { cli, text }) => {
     `⦑ ➊ ⦒ ⦂ الاسم ↜ ⟦ ${bot.name || "بدون اسم"} ⟧\n` +
     `⦑ ➋ ⦒ ⦂ الرقم ↜ ⟦ ${bot.phone} ⟧\n\n` +
     `── ⋅ ⋅ ── 🪻 ── ⋅ ⋅ ── \n` +
-    `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : 𝐕𝐈𝐈𝟕 ╷`
+    `> ⦂ 𝐫𝐞𝐳𝐞 ↚ 𝐛𝐲 : AFROTO ╷`
   );
 };
 
