@@ -1,55 +1,50 @@
-import { Scrapy } from "meowsab";
+const handler = async (m, { conn, text }) => {
+ if (!text) return m.reply("💙 ~ اكتب نص الفيديو او الاغنيه ~ ❤️")
+  const response = await fetch(`https://emam-api.web.id/home/sections/Search/api/YouTube/search?q=${text}`);
+  const data = await response.json();
+  const { title, image, description, timestamp: time, url } = data.data[0];
 
-const handler = async (m, { conn, command, text }) => {
-  if (!text) throw '*❲ ❤️ ❳ ~ حط رابط جنب الامر ~ ❲ 💙 ❳ *';
-  
-  if (!text.match(/youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/shorts\//)) {
-    throw '*❌ ~ الرابط مش صحيح ~ حط رابط يوتيوب صحيح*';
-  }
-  
-  try {
-    const isAudio = command === "يوت_اغنيه" || command === "ytmp3";
-    
-    await conn.sendMessage(m.chat, { react: { text: '⏳', key: m.key } });
-
-    const res = await (isAudio ? Scrapy.ytmp3(text) : Scrapy.ytmp4(text));
-    
-    if (!res || !res.downloadUrl) {
-      throw '❌ فشل في جلب رابط التحميل، جرب رابط آخر.';
-    }
-    
-    const type = isAudio ? 'اغـانـي' : 'فيـديـوز';
-    let caption = `*🐞 YouTube | يـوتـيـوب ${type} 🐞*\n\n`;
-    caption += `*❲ 📽️ ❳ الـعـنـون:* ${res.title || 'غير معروف'}\n`;
-    caption += `*❲ 📢 ❳ الـقـنـاة:* ${res.channel || 'غير معروف'}\n\n`;
-    caption += `> _*جارٍ الإرسال...*_`;
-    
-    await conn.sendMessage(m.chat, { 
-      text: caption,
-      contextInfo: {
-        externalAdReply: {
-          title: res.title || 'YouTube Download',
-          body: 'بواسطة: 𝐵𝛩𝑇 𝐖𝐇𝐀𝐓𝐒𝐀𝐏𝐏 𝐁𝐋𝐀𝐂𝐊',
-          thumbnailUrl: res.thumbnail,
-          mediaType: 1,
-          renderLargerThumbnail: true
+ 
+  await conn.sendButton(
+    m.chat,
+    {
+      imageUrl: image,
+      bodyText: `${title} ╎ ${time}`,
+      footerText: "🕸️ 𝐃𝐨𝐰𝐧𝐥𝐨𝐚𝐝 ~ 𝐘𝐨𝐮𝐓𝐮𝐛𝐞 🕸️",
+      buttons: [
+        {
+          name: "quick_reply",
+          params: {
+            display_text: "🎼 ╎ تـحـمـيـل صـوت",
+            id: `.يوت_اغنيه ${url}`
+          }
+        },
+        {
+          name: "quick_reply",
+          params: {
+            display_text: "🎬 ╎ تـحـمـيـل فـيـديـو",
+            id: `.يوتيوب ${url}`
+          }
         }
+      ],
+      mentions: [m.sender],
+      newsletter: {
+        name: "𝐵𝛩𝑇 𝐖𝐇𝐀𝐓𝐒𝐀𝐏𝐏 𝐁𝐋𝐀𝐂𝐊 🇪🇬 ~ 𝐂𝐡𝐚𝐧𝐧𝐞𝐥 🕷️",
+        jid: "120363291329944922@newsletter"
+      },
+      interactiveConfig: {
+        buttons_limits: 10,
+        list_title: "",
+        button_title: "",
+        canonical_url: url
       }
-    });
-    
-    await conn.sendMessage(m.chat, isAudio ? { 
-      audio: { url: res.downloadUrl }, 
-      mimetype: 'audio/mpeg'
-    } : { 
-      video: { url: res.downloadUrl }, 
-      caption: `*تم التحميل بنجاح: ${res.title}*`
-    }, { quoted: m });
-
-  } catch (e) {
-    console.error(e);
-    throw '❌ حدث خطأ أثناء الاتصال بـ API التحميل. قد يكون الرابط غير مدعوم أو الـ API متوقف.';
-  }
+    },
+    m
+  );
 };
 
-handler.command = ['يوت_اغنيه', 'يوتيوب', "ytmp3", "ytmp4"];
+handler.usage = ["فيديو", "اغنيه", "شغل"];
+handler.category = "downloads";
+handler.command = ["اغنيه", "فيديو", "اغنية", "شغل", "video"];
+
 export default handler;
